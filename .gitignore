@@ -1,0 +1,25 @@
+# Track the active learning and controller projects.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/PythonAPI/
+/PythonAPI/*
+!/PythonAPI/learning/
+!/carla_controller/
+!/sim_controller/
+!/bluepill_pedals/
+!/bluepill_loadpedal
+
+# Local tooling and generated files.
+platformio.ini
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+/PythonAPI/learning/artifacts/
+/carla_controller/acc_backup/

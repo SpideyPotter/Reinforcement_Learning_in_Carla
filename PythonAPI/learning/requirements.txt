@@ -1,0 +1,10 @@
+# Install CUDA torch separately; see README.md.
+gymnasium==1.2.3
+stable-baselines3==2.7.1
+networkx==3.4.2
+shapely>=2,<3
+numpy==1.26.4
+Pillow>=10,<13
+pygame==2.6.1
+imageio>=2.34,<3
+imageio-ffmpeg>=0.5,<1

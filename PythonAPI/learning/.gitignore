@@ -1,0 +1,6 @@
+__pycache__/
+artifacts/demos/
+artifacts/bc*/
+artifacts/ppo*/
+artifacts/eval*/
+artifacts/dataset.json

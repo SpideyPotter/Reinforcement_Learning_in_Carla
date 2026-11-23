@@ -1,0 +1,18 @@
+{
+  "device_name": "PRJ_IV",
+  "joystick_index": null,
+  "vid": 7855,
+  "pid": 50,
+  "mapping_verified": true,
+  "steering": {"axis": 0, "invert": false},
+  "throttle": {"axis": 1, "invert": false},
+  "brake": {"axis": 2, "invert": false},
+  "steering_gain": 1.0,
+  "steering_exponent": 1.0,
+  "steering_deadzone": 0.0,
+  "report_timeout": 0.5,
+  "host": "localhost",
+  "port": 2000,
+  "map": "Town10HD_Opt",
+  "fixed_delta_seconds": 0.02
+}

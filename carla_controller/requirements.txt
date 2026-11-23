@@ -1,0 +1,7 @@
+pygame>=2.6,<3
+numpy>=1.26,<3
+hidapi>=0.14,<0.16
+# Installed server: CARLA 0.9.16. Bundled Windows wheel requires CPython 3.12 x64.
+carla==0.9.16
+
+pyserial>=3.5,<4
