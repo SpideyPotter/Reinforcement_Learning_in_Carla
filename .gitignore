@@ -3,6 +3,9 @@
 !/.gitignore
 !/LICENSE
 !/README.md
+!/docs/
+/docs/*
+!/docs/screenshots/
 !/PythonAPI/
 /PythonAPI/*
 !/PythonAPI/learning/

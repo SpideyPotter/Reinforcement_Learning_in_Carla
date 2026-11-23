@@ -2,6 +2,26 @@
 
 This repository contains the CARLA imitation and reinforcement learning workflows, the Windows controller client, and the STM32 firmware for the simulator wheel and pedals.
 
+## Screenshots
+
+### Town02 driving demo
+
+![CARLA chase camera with lane boundaries, traffic signal status, and a route minimap](docs/screenshots/town02-driving.png)
+
+The hybrid demo shows the planned route and its stop point alongside the chase-camera view.
+
+### A-to-B route picker
+
+![Town02 route picker displaying a 272-meter route from A to B](docs/screenshots/route-picker.png)
+
+Choose a start and destination, add waypoints, and preview the route before driving.
+
+### Parking target
+
+![CARLA parking bay with a yellow boundary and a blue heading arrow](docs/screenshots/parking-bay.png)
+
+The parking overlay marks the target bay and the required final heading.
+
 ## Learning and evaluation
 
 [PythonAPI/learning](PythonAPI/learning/README.md) contains the environment, data collection, training, policy evaluation, route demos, and tests. The [BC + SAC workflow](PythonAPI/learning/BC_SAC_WORKFLOW.md) covers behavioral cloning and off-policy reinforcement learning. The [state workflow](PythonAPI/learning/STATE_WORKFLOW.md) covers the simulator-state benchmark. See the learning README for the PilotNet and earlier PPO workflows.
