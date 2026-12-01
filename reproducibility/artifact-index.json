@@ -1,0 +1,115 @@
+{
+  "folder": "large_artifacts/carla-2026-12-01",
+  "restored_paths": 139640,
+  "unique_payloads": 119363,
+  "original_bytes": 36590315120,
+  "archive_bytes": 19711328768,
+  "manifest_sha256": "9b16a02a63b539a428d6d0f581147351ef97bc71665cd34c02303a2586788f37",
+  "archives": [
+    {
+      "name": "payload-001.zip",
+      "bytes": 505567349,
+      "sha256": "8c8c98553ae7724b042da8b86df502c5b741293f7a3f21163ca51ee3c9f558c7"
+    },
+    {
+      "name": "payload-002.zip",
+      "bytes": 2454497016,
+      "sha256": "7e8f72ea149e79418c00a372d7a7393edb9bfeaf11dfaa105b7cc50089207d07"
+    },
+    {
+      "name": "payload-003.zip",
+      "bytes": 144025161,
+      "sha256": "e75988173347b70e958448fb3998f95980f0f3ca050af03ad97ed5874a7f8610"
+    },
+    {
+      "name": "payload-004.zip",
+      "bytes": 2410918519,
+      "sha256": "6e719af216738886a480536d6026b8cb3fd2cfda5496462b71850621b1587619"
+    },
+    {
+      "name": "payload-005.zip",
+      "bytes": 977093234,
+      "sha256": "86302fa27689d75e5b074e05223c85aa75befbbd4dcb99927a4185f2d253c97b"
+    },
+    {
+      "name": "payload-006.zip",
+      "bytes": 1052970043,
+      "sha256": "0c56d84d482b1ba28f833a58fe681afab6472ef5a303e975ffa6021bfaa6c718"
+    },
+    {
+      "name": "payload-007.zip",
+      "bytes": 1054640965,
+      "sha256": "ea9258b2fd11a408deb4e2d4e9e9a3fc821befedf01e139851a2f67dfb798dd7"
+    },
+    {
+      "name": "payload-008.zip",
+      "bytes": 1055473939,
+      "sha256": "b9e500018910a5171684122d4199fa0b791f3976060c013ba944404f850eb536"
+    },
+    {
+      "name": "payload-009.zip",
+      "bytes": 1056367124,
+      "sha256": "85bc3c0b876c188421026cbc9790db470a4dbf1be36c7ea10474f5d11e38df46"
+    },
+    {
+      "name": "payload-010.zip",
+      "bytes": 1052884499,
+      "sha256": "80a2c2a57a99e1d4bb4c60aee1251818c2c985093c8eed438cc1786ddfea21c9"
+    },
+    {
+      "name": "payload-011.zip",
+      "bytes": 1057431087,
+      "sha256": "7225bf5b27828f782feedece18aa2bad7a5b860c32e9c8b33b66c6d617ed2cb1"
+    },
+    {
+      "name": "payload-012.zip",
+      "bytes": 293148314,
+      "sha256": "a01043fdbaff6a3cc9fa86fa7c6df7e00b2a8fce86d927d1d67c327811084bff"
+    },
+    {
+      "name": "payload-013.zip",
+      "bytes": 81875442,
+      "sha256": "7f3d756e83861bb16b9082af834b4d8269a0f4a7da42cf22fa6d1376902bbcd6"
+    },
+    {
+      "name": "payload-014.zip",
+      "bytes": 89655185,
+      "sha256": "dc590c186d6b4c6143ce980423d45d981b531f72a5380ea275eab22fa9868e2d"
+    },
+    {
+      "name": "payload-015.zip",
+      "bytes": 873191066,
+      "sha256": "197008ce9e4c7eb6007a75c3879c8ef92009098833b7e015f50dd18de1afd236"
+    },
+    {
+      "name": "payload-016.zip",
+      "bytes": 1041270590,
+      "sha256": "846cb91217488525356077464451f4506193214b12f849d58731ba8ba051edf0"
+    },
+    {
+      "name": "payload-017.zip",
+      "bytes": 1040519231,
+      "sha256": "32aa9ac6f5ae3bcd4823213cb0fbd044340fb443ddc327b8dab0ae21945e9332"
+    },
+    {
+      "name": "payload-018.zip",
+      "bytes": 1035953838,
+      "sha256": "ca07632dda6fe519d15efa293d2a18e37cf9c00d03789ed5baa0db2fa381aca7"
+    },
+    {
+      "name": "payload-019.zip",
+      "bytes": 1049697905,
+      "sha256": "4a057fca4838bcc536e1a27823bb95cfe2d4621d4cd4db325c491929bd57c3e7"
+    },
+    {
+      "name": "payload-020.zip",
+      "bytes": 1072852580,
+      "sha256": "4bc694b5f967ac398c52f75ac88ec9a896d11026462ab514c03e99aefa07b1c0"
+    },
+    {
+      "name": "payload-021.zip",
+      "bytes": 311295681,
+      "sha256": "9febc9f3894384dc8b277ca4eb8b949c771f568d2479e9837409d52989ca9977"
+    }
+  ]
+}

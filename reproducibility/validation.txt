@@ -1,0 +1,17 @@
+CARLA final reproducibility handoff - 1 December 2026
+
+Learning suite: 60 tests passed (unittest discover -s learning/tests -v).
+Archive smoke check: passed deduplication, SHA-256 validation, restoration,
+overwrite refusal and path traversal refusal in a temporary fixture.
+Full final archive: all 21 ZIP parts and all 119,363 unique decompressed
+payloads verified; 139,640 original paths represented. No errors.
+Original source bytes represented: 36,590,315,120 (duplicates included).
+Compressed ZIP payload bytes: 19,711,328,768.
+New handoff documentation/tooling: Git whitespace check passed.
+Imported pre-existing CARLA examples retain upstream whitespace; no formatting
+rewrite was applied to those historical sources.
+No new CARLA simulation, training, live model evaluation or firmware flashing
+was performed during this handoff. Saved experiment verification reports remain
+inside the artifacts. No remote Git push was performed.
+Drive folder created, but no payload uploaded: connector rejected first file
+above its 100 MiB limit. User will upload the finished folder manually.

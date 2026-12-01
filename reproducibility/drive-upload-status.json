@@ -1,0 +1,8 @@
+{
+  "folder_url": "https://drive.google.com/drive/folders/1jWnSpmpTjOymNQ2JxxAIg28mnhy4hmMs",
+  "status": "manual_upload_by_user",
+  "uploaded_payloads_by_agent": [],
+  "connector_limit_bytes": 104857600,
+  "local_folder": "large_artifacts/carla-2026-12-01",
+  "instruction": "Upload all files in the local folder after verification completes. Keep the original filenames."
+}

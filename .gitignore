@@ -13,9 +13,29 @@
 !/sim_controller/
 !/bluepill_pedals/
 !/bluepill_loadpedal
+!/REPRODUCIBILITY.md
+!/reproducibility/
+!/forza_wheel_buttons.py
+!/Start Forza Wheel Buttons.cmd
+!/PythonAPI/examples/
+/PythonAPI/examples/*
+!/PythonAPI/examples/*.py
+!/PythonAPI/examples/*.md
+!/PythonAPI/examples/*.txt
+!/PythonAPI/examples/*.cpp
+!/PythonAPI/examples/*.yaml
+!/PythonAPI/carla/
+/PythonAPI/carla/*
+!/PythonAPI/carla/agents/
+!/PythonAPI/util/
+/PythonAPI/util/*
+!/PythonAPI/util/*.py
+!/PythonAPI/util/requirements.txt
 
 # Local tooling and generated files.
 platformio.ini
+!/sim_controller/platformio.ini
+!/bluepill_pedals/platformio.ini
 .pio/
 .pioenvs/
 .piolibdeps/

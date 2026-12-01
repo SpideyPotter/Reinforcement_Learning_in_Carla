@@ -2,6 +2,10 @@
 
 This repository contains the CARLA imitation and reinforcement learning workflows, the Windows controller client, and the STM32 firmware for the simulator wheel and pedals.
 
+Start with [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the final experiment results,
+exact environment, artifact download/restore procedure, rerun commands and known
+limits. Datasets, models and replay buffers are stored separately from Git.
+
 ## Screenshots
 
 ### Town02 driving demo
@@ -36,4 +40,4 @@ Use CARLA 0.9.16 with the matching Python API. The learning README gives the Win
 
 ## Local dependencies and generated files
 
-Supply your CARLA installation, datasets, and checkpoints locally. PlatformIO configuration and build files are local too. Restore your project's local `platformio.ini` before building or flashing the firmware. Keep motor power off during flashing and follow the wiring and commissioning instructions in the firmware README.
+Supply your CARLA installation and restore datasets/checkpoints using the reproducibility guide. Firmware `platformio.ini` files are included; compiler toolchains and build caches remain local. Keep motor power off during flashing and follow the wiring and commissioning instructions in the firmware README.
